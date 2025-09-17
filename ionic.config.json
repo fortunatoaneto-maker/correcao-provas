@@ -1,0 +1,7 @@
+{
+  "name": "corrigir-provas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
